@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cortical thickness of the inferior frontal and angular gyri across pregnancy and the postpartum period: a single-participant pipeline
 
 This repository documents how cortical thickness was processed and analysed for one participant scanned 27 times between pre-conception and two years postpartum. It contains the processing specifications, the statistical specifications, the figure specifications, the analysis code and a condensed log of the decisions made during the work.
@@ -54,3 +55,6 @@ Replace the placeholders `/path/to/project`, `/path/to/ds005299` and `/path/to/l
 ## Citation and disclosure
 
 The analysis was carried out with AI-assisted tooling (Wanda, on CyberBench-Neuro). Every number was produced by the code listed here, and the decisions were made by the author. The FreeSurfer, nlme and Destrieux references should be cited from the original publications.
+=======
+# maternal_brain_project_wanda_preprocessing
+>>>>>>> 26127d4b54274d71079c0322003d05501e535917
